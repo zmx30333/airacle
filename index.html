@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="一家专注于可靠交付、长期合作和高质量服务的现代企业官网。"
+    />
+    <title>公司名称 | 可靠的企业服务伙伴</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark">C</span>
+        <span>公司名称</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#services">服务</a>
+        <a href="#advantages">优势</a>
+        <a href="#cases">案例</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <a class="header-action" href="#contact">预约沟通</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="公司介绍">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Enterprise Website</p>
+          <h1>把专业能力，变成客户看得见的信任。</h1>
+          <p class="hero-copy">
+            我们为成长型企业提供清晰、稳定、可持续的解决方案，从需求梳理到落地交付，帮助团队更高效地服务客户。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact">获取方案</a>
+            <a class="button secondary" href="#services">了解服务</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" aria-label="公司数据">
+        <div>
+          <p class="section-kicker">About Us</p>
+          <h2>以结果为导向的企业服务团队</h2>
+        </div>
+        <div class="stats">
+          <div>
+            <strong>8+</strong>
+            <span>年行业经验</span>
+          </div>
+          <div>
+            <strong>120+</strong>
+            <span>服务项目</span>
+          </div>
+          <div>
+            <strong>95%</strong>
+            <span>客户续约率</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="section-heading">
+          <p class="section-kicker">Services</p>
+          <h2>核心服务</h2>
+        </div>
+        <div class="service-grid">
+          <article class="card">
+            <span class="card-index">01</span>
+            <h3>战略咨询</h3>
+            <p>梳理业务目标、市场定位和增长路径，让团队的每一步行动都有清晰依据。</p>
+          </article>
+          <article class="card">
+            <span class="card-index">02</span>
+            <h3>方案实施</h3>
+            <p>围绕客户场景设计可执行方案，并通过项目管理机制保障高质量交付。</p>
+          </article>
+          <article class="card">
+            <span class="card-index">03</span>
+            <h3>持续运营</h3>
+            <p>提供长期支持、数据复盘和流程优化，帮助业务能力持续沉淀。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="band" id="advantages">
+        <div class="section">
+          <div class="section-heading">
+            <p class="section-kicker">Why Us</p>
+            <h2>选择我们的理由</h2>
+          </div>
+          <div class="advantage-list">
+            <div>
+              <h3>沟通透明</h3>
+              <p>关键节点、风险和进度及时同步，合作过程清楚可控。</p>
+            </div>
+            <div>
+              <h3>交付稳定</h3>
+              <p>用成熟流程拆解复杂项目，降低不确定性，保证结果质量。</p>
+            </div>
+            <div>
+              <h3>长期视角</h3>
+              <p>不只完成一次项目，更关注能力建设和后续增长空间。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cases" id="cases">
+        <div class="section-heading">
+          <p class="section-kicker">Cases</p>
+          <h2>典型合作场景</h2>
+        </div>
+        <div class="case-layout">
+          <div class="case-copy">
+            <h3>从业务梳理到上线运营的一体化支持</h3>
+            <p>
+              面向制造、科技、专业服务等企业，我们帮助客户建立标准化服务流程、优化对外展示，并提升销售线索转化效率。
+            </p>
+          </div>
+          <ul class="case-points">
+            <li>品牌官网与数字化触点建设</li>
+            <li>客户旅程和业务流程优化</li>
+            <li>项目管理、数据复盘和持续迭代</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2>聊聊你的业务目标</h2>
+          <p>把你的公司介绍、服务范围和联系方式替换进来，这个官网就可以作为 Cloudflare Pages 静态站直接部署。</p>
+        </div>
+        <form class="contact-form" name="contact" method="post">
+          <label>
+            姓名
+            <input type="text" name="name" placeholder="你的姓名" />
+          </label>
+          <label>
+            邮箱
+            <input type="email" name="email" placeholder="name@example.com" />
+          </label>
+          <label>
+            需求
+            <textarea name="message" rows="4" placeholder="简单说说你想咨询的内容"></textarea>
+          </label>
+          <button class="button primary" type="submit">发送咨询</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> 公司名称</span>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
